@@ -10,7 +10,8 @@ services:
       dockerfile: Services/Catalog/Catalog.API/Dockerfile
   distributedcache:
     image: redis
-
+  orderdb:
+    image: mcr.microsoft.com/mssql/server
   basket.api:
     image: ${DOCKER_REGISTRY-}basketapi
     build:
