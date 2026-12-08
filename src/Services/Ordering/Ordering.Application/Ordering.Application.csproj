@@ -13,7 +13,7 @@
 
   <ItemGroup>
     <Folder Include="Orders\EventHandlers\Integration\" />
-    <Folder Include="Orders\Queries\" />
+    <Folder Include="Orders\Queries\GetOrdersByCustomer\" />
   </ItemGroup>
 
   <ItemGroup>
