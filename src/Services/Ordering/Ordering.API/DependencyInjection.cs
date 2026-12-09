@@ -2,6 +2,7 @@
 //using HealthChecks.UI.Client;
 //using Microsoft.AspNetCore.Diagnostics.HealthChecks;
 //using Microsoft.Extensions.Configuration;
+using BuildingBlocks.Exceptions.Handler;
 using Carter;
 namespace Ordering.API;
 
@@ -11,7 +12,7 @@ public static class DependencyInjection
     {
         services.AddCarter();
 
-        //services.AddExceptionHandler<CustomExceptionHandler>();
+        services.AddExceptionHandler<CustomExceptionHandler>();
         //services.AddHealthChecks()
         //    .AddSqlServer(configuration.GetConnectionString("Database")!);
 
@@ -22,7 +23,7 @@ public static class DependencyInjection
     {
         app.MapCarter();
 
-        //app.UseExceptionHandler(options => { });
+        app.UseExceptionHandler(options => { });
         //app.UseHealthChecks("/health",
         //    new HealthCheckOptions
         //    {
