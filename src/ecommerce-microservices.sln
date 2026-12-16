@@ -35,6 +35,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ordering.Infrastructure", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks.Messaging", "BuildingBlocks\BuildingBlocks.Messaging\BuildingBlocks.Messaging.csproj", "{67F83A94-5256-4A30-A4E9-8ED8F749196C}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ApiGateways", "ApiGateways", "{645FE5B5-C4F7-4A54-B4AB-A19401DED373}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YarpApiGateway", "ApiGateways\YarpApiGateway\YarpApiGateway.csproj", "{DBD79D39-5B00-4F0F-9C92-7F31B9FF30B2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -81,6 +85,10 @@ Global
 		{67F83A94-5256-4A30-A4E9-8ED8F749196C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{67F83A94-5256-4A30-A4E9-8ED8F749196C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{67F83A94-5256-4A30-A4E9-8ED8F749196C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBD79D39-5B00-4F0F-9C92-7F31B9FF30B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBD79D39-5B00-4F0F-9C92-7F31B9FF30B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBD79D39-5B00-4F0F-9C92-7F31B9FF30B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBD79D39-5B00-4F0F-9C92-7F31B9FF30B2}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -99,6 +107,7 @@ Global
 		{F3AD2B0B-B186-4590-8227-E66049C34671} = {060E8845-4F21-422A-B33C-A56F6470F62F}
 		{EF1194BD-BF41-4EDD-8ECB-B5977D10D4A2} = {060E8845-4F21-422A-B33C-A56F6470F62F}
 		{67F83A94-5256-4A30-A4E9-8ED8F749196C} = {23964308-6BF0-46D8-8800-03B03A5B3941}
+		{DBD79D39-5B00-4F0F-9C92-7F31B9FF30B2} = {645FE5B5-C4F7-4A54-B4AB-A19401DED373}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {C2DC79E9-81F5-4B1B-820D-93F0755CB283}
